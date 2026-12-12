@@ -10,7 +10,7 @@ Based on Kurogami2134's Target Camera, with fixes and improvements. Made by blue
 - Press **L + D-Pad Left / Right** to switch to another monster in the area. You can switch targets while holding R and moving.
 - Press **L + D-Pad Down** to turn target lock off.
 - When the locked monster dies, the lock moves to another monster in the area automatically.
-- While locked, D-Pad Up/Down does not move the camera up and down (pitch lock), so the camera stays on the monster.
+- While locked, the camera height adjusts automatically to the monster's height, so flying monsters stay in frame. D-Pad Up/Down does not move the camera manually while locked; your own camera level is restored when you unlock.
 - Monster icons show above the HUD while lock is on, so you can see which monsters you can switch to.
 
 There is also an optional entry, `Hunter's Gaze (R + D-Pad)`, off by default. Enabling it adds R + D-Pad Up to turn lock on and R + D-Pad Down to turn it off, alongside L. L stays the default.
